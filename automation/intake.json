@@ -1,0 +1,80 @@
+{
+  "name": "SupplyGuard | Capture current signals",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "id": "schedule-intake",
+      "name": "Every five minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "job-intake",
+      "name": "Capture current signals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8002/api/v1/automation/jobs/intake",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 15000,
+          "redirect": {
+            "redirect": {
+              "followRedirects": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "manual-intake",
+      "name": "Run on demand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 200],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Run on demand": {
+      "main": [[{ "node": "Capture current signals", "type": "main", "index": 0 }]]
+    },
+    "Every five minutes": {
+      "main": [
+        [
+          {
+            "node": "Capture current signals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

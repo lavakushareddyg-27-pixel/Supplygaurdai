@@ -1,0 +1,37 @@
+.po-intro { margin: -8px 0 22px; font-size: 14px; color: var(--muted); }
+.po .cat-toolbar > select { min-width: 120px; }
+.po .catalog-list th:nth-child(6), .po .catalog-list td:nth-child(6) { text-align: right; }
+.po .catalog-list td[data-label="Total"] { min-width: 130px; }
+.po .po-status { text-transform: none; }
+.po-status.confirmed { background: #e9f1ff; color: #215ac3; }
+.po-status.shipped { background: #eee9fa; color: #6844a0; }
+.po-status.partially_delivered { background: #fff1d9; color: #87530f; }
+.po-status.delivered { background: #e6f8ee; color: #197450; }
+.po-overdue { display: table; margin-top: 4px; padding: 2px 6px; border-radius: 5px;
+  background: #fce8eb; color: #a02a3e; font-size: 11px; font-weight: 700; }
+.po-money { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.po-dialog { width: min(615px,100vw); }
+.po-review { margin-top: 20px; padding: 14px; background: #f3f7ff; border: 1px solid #d7e4fa;
+  border-radius: 10px; color: #173766; line-height: 1.5; overflow-wrap: anywhere; }
+.po-review > div:first-child { display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px; }
+.po-review h3 { font-size: 15px; font-weight: 650; }
+.po-review p, .po-review > div:last-child:not(:empty) { margin-top: 8px; }
+.po-review [role="alert"] { color: #a02a3e; }
+.po-dialog .cat-body { font-size: 14px; }
+.po-controls { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 22px; }
+.po-dialog .cat-error button { margin-top: 7px; text-decoration: underline; }
+.po-lines article { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px 14px;
+  padding: 14px 0; border-bottom: 1px solid var(--line); }
+.po-lines article > div:nth-child(2), .po-lines article > p { text-align: right; }
+.po-line-actions { grid-column: 1 / -1; display: flex; gap: 14px; }
+.po-lines > p { padding-top: 4px; }
+.po-muted { color: var(--muted); font-size: 13px; }
+.po-field { display: grid; justify-items: start; gap: 6px; }
+@container (max-width: 880px) {
+  .po .catalog-list td[data-label="Total"] { min-width: 0; text-align: left; }
+}
+@container (max-width: 600px) {
+  .po .cat-toolbar > select { min-width: 110px; }
+  .po-intro { font-size: 13px; }
+}

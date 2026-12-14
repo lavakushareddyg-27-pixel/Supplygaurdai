@@ -1,0 +1,24 @@
+.sourcing { color: var(--ink); font-size: 14px; overflow-wrap: anywhere; }
+.sourcing h1 { font-size: clamp(22px,3vw,28px); letter-spacing: -.03em; font-weight: 700; }
+.sourcing p { color: var(--muted); line-height: 1.6; margin: 5px 0; }
+.sourcing a { color: var(--blue); font-weight: 600; }
+.sourcing-grid { margin-top: 22px; display: grid; grid-template-columns: minmax(270px,35%) minmax(0,1fr); gap: 18px; align-items: start; }
+.sourcing .surface { min-width: 0; padding: clamp(16px,2vw,24px); margin-bottom: 16px; }
+.sourcing .quote-action { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin-top: 12px; }
+.sourcing .quote-action label { max-width: 175px; }
+.sourcing .quote-action button { background: #e9f1ff; color: #194abf; padding: 9px 16px; }
+.sourcing .quote-action button:hover { background: #dce9ff; }
+.sourcing h2, .sourcing button { display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 650; }
+.sourcing fieldset { min-width: 0; display: grid; grid-template-columns: minmax(0,1fr); gap: 14px; }
+.sourcing label { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+.sourcing input, .sourcing select { min-width: 0; width: 100%; border: 1px solid #cbd6e6; border-radius: 7px; padding: 9px; font-weight: 400; background: white; }
+.sourcing button { background: var(--blue); color: white; font-size: 14px; padding: 11px; border-radius: 8px; justify-content: center; }
+.sourcing button:hover { background: #164bb8; }
+.sourcing :disabled { opacity: .7; }
+.sourcing article { padding: 14px 0; border-top: 1px solid var(--line); margin-top: 12px; }
+.sourcing h3, .sourcing small { color: #925511; font-weight: 600; }
+.sourcing-total { display: block; margin-top: 12px; font-size: 24px; color: #164bb8; font-variant-numeric: tabular-nums; }
+.sourcing-empty { display: grid; justify-items: center; text-align: center; gap: 8px; min-height: 240px; align-content: center; }
+.sourcing-empty p { max-width: 400px; }
+.sourcing [role=alert] { background: #ffeced; color: #92203b; border-radius: 8px; padding: 12px; }
+@media (max-width: 850px) { .sourcing-grid { grid-template-columns: minmax(0,1fr); gap: 0; } }

@@ -1,0 +1,46 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+/frontend/next-env.d.ts
+
+# Local data, notebooks, and model artifacts
+/data/raw/*
+/data/processed/*
+/data/simulated/*
+/data/documents/*
+!/data/*/.gitkeep
+/data/supplyguard.db*
+/data/.demo/
+/backend/ml/artifacts/
+/backend/rag/index/
+.ipynb_checkpoints/
+
+# Local workspace and OS artifacts
+/work/
+/outputs/
+Thumbs.db
+Desktop.ini
+.DS_Store

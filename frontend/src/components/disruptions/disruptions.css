@@ -1,0 +1,37 @@
+.disruptions { font-size: 14px; color: var(--ink); overflow-wrap: anywhere; }
+.disruptions header, .ds-list button { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.disruptions h1 { font-size: clamp(22px, 3vw, 28px); font-weight: 700; letter-spacing: -.03em; }
+.disruptions p, .disruptions small { color: var(--muted); line-height: 1.55; }
+.disruptions small, .ds-meta { font-size: 12px; }
+.disruptions button, .disruptions a, .disruptions h3 { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
+.disruptions button { background: white; border: 1px solid var(--line); border-radius: 8px; padding: 9px 14px; }
+.disruptions button:disabled { opacity: .65; cursor: wait; }
+.disruptions button:hover { background: #edf3ff; }
+.disruptions a { color: var(--blue); margin-top: 12px; }
+.disruptions .ds-primary { background: var(--blue); color: white; border-color: transparent; }
+.disruptions .ds-primary:hover { background: #194abf; }
+.ds-grid { margin-top: 24px; display: grid; grid-template-columns: minmax(235px, 33%) minmax(0, 1fr); align-items: start; gap: 18px; }
+.ds-list { max-height: 76vh; overflow: auto; }
+.ds-list h2 { padding: 16px 18px; font-weight: 650; }
+.ds-list h2 span { color: var(--blue); margin-left: 6px; }
+.ds-list button { width: 100%; text-align: left; padding: 15px 18px; border: 0; border-top: 1px solid var(--line); border-radius: 0; }
+.ds-list button[aria-pressed=true] { background: #eef4ff; box-shadow: inset 3px 0 var(--blue); }
+.ds-list button span { display: grid; gap: 2px; min-width: 0; }
+.ds-list small { font-weight: 400; }
+.ds-detail { padding: clamp(16px, 2vw, 28px); }
+.ds-detail h2 { font-size: 21px; font-weight: 650; margin-top: 10px; }
+.ds-meta, .ds-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.ds-meta span { background: #edf3ff; color: #2457b9; border-radius: 6px; padding: 4px 9px; font-weight: 600; }
+.ds-meta .urgent, .disruptions [role=alert] { background: #fff1ef; color: #aa3028; }
+.ds-block { border-top: 1px solid var(--line); padding-top: 17px; margin: 18px 0; }
+.ds-block h3 { display: flex; margin-bottom: 7px; color: var(--navy); }
+.ds-block h3 svg { color: var(--blue); }
+.ds-block .ds-gap { color: #905412; }
+.ds-block article { border-left: 2px solid #bbd2fb; padding-left: 13px; margin-top: 14px; }
+.ds-block article small { margin-left: 10px; }
+.ds-actions { margin-top: 12px; }
+.ds-empty { display: grid; place-items: center; gap: 12px; margin-top: 20px; padding: 48px 12px; }
+@media (max-width: 860px) {
+  .ds-grid { grid-template-columns: minmax(0,1fr); }
+  .ds-list { max-height: 255px; }
+}

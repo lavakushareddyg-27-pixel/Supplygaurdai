@@ -1,0 +1,234 @@
+{
+  "rows": 10324,
+  "columns": 33,
+  "fields": {
+    "ID": {
+      "type": "integer",
+      "blank": 0,
+      "distinct_nonblank": 10324,
+      "numeric": 10324,
+      "nonnumeric": 0,
+      "fractional": 0
+    },
+    "Project Code": {
+      "type": "identifier_text",
+      "blank": 0,
+      "distinct_nonblank": 142
+    },
+    "PQ #": {
+      "type": "identifier_text",
+      "blank": 0,
+      "distinct_nonblank": 1237
+    },
+    "PO / SO #": {
+      "type": "identifier_text",
+      "blank": 0,
+      "distinct_nonblank": 6233
+    },
+    "ASN/DN #": {
+      "type": "identifier_text",
+      "blank": 0,
+      "distinct_nonblank": 7030
+    },
+    "Country": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 43
+    },
+    "Managed By": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 4
+    },
+    "Fulfill Via": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 2
+    },
+    "Vendor INCO Term": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 8
+    },
+    "Shipment Mode": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 5,
+      "literal_na": 360
+    },
+    "PQ First Sent to Client Date": {
+      "type": "date_text",
+      "blank": 0,
+      "distinct_nonblank": 765,
+      "date_markers": {
+        "Pre-PQ Process": 2476,
+        "Date Not Captured": 205
+      },
+      "invalid_dates": 0,
+      "date_min": "2009-01-04",
+      "date_max": "2015-07-07"
+    },
+    "PO Sent to Vendor Date": {
+      "type": "date_text",
+      "blank": 0,
+      "distinct_nonblank": 897,
+      "date_markers": {
+        "Date Not Captured": 328,
+        "N/A - From RDC": 5404
+      },
+      "invalid_dates": 0,
+      "date_min": "2006-04-19",
+      "date_max": "2015-08-24"
+    },
+    "Scheduled Delivery Date": {
+      "type": "date_text",
+      "blank": 0,
+      "distinct_nonblank": 2006,
+      "date_markers": {},
+      "invalid_dates": 0,
+      "date_min": "2006-05-02",
+      "date_max": "2015-12-31"
+    },
+    "Delivered to Client Date": {
+      "type": "date_text",
+      "blank": 0,
+      "distinct_nonblank": 2093,
+      "date_markers": {},
+      "invalid_dates": 0,
+      "date_min": "2006-05-02",
+      "date_max": "2015-09-14"
+    },
+    "Delivery Recorded Date": {
+      "type": "date_text",
+      "blank": 0,
+      "distinct_nonblank": 2042,
+      "date_markers": {},
+      "invalid_dates": 0,
+      "date_min": "2006-05-02",
+      "date_max": "2015-09-14"
+    },
+    "Product Group": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 5
+    },
+    "Sub Classification": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 6
+    },
+    "Vendor": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 73
+    },
+    "Item Description": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 184
+    },
+    "Molecule/Test Type": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 86
+    },
+    "Brand": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 48
+    },
+    "Dosage": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 55,
+      "literal_na": 1736
+    },
+    "Dosage Form": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 17
+    },
+    "Unit of Measure (Per Pack)": {
+      "type": "integer",
+      "blank": 0,
+      "distinct_nonblank": 31,
+      "numeric": 10324,
+      "nonnumeric": 0,
+      "fractional": 0
+    },
+    "Line Item Quantity": {
+      "type": "integer",
+      "blank": 0,
+      "distinct_nonblank": 5065,
+      "numeric": 10324,
+      "nonnumeric": 0,
+      "fractional": 0
+    },
+    "Line Item Value": {
+      "type": "decimal",
+      "blank": 0,
+      "distinct_nonblank": 8741,
+      "numeric": 10324,
+      "nonnumeric": 0
+    },
+    "Pack Price": {
+      "type": "decimal",
+      "blank": 0,
+      "distinct_nonblank": 1175,
+      "numeric": 10324,
+      "nonnumeric": 0
+    },
+    "Unit Price": {
+      "type": "decimal",
+      "blank": 0,
+      "distinct_nonblank": 183,
+      "numeric": 10324,
+      "nonnumeric": 0
+    },
+    "Manufacturing Site": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 88
+    },
+    "First Line Designation": {
+      "type": "text",
+      "blank": 0,
+      "distinct_nonblank": 2
+    },
+    "Weight (Kilograms)": {
+      "type": "mixed_decimal_text",
+      "blank": 0,
+      "distinct_nonblank": 4688,
+      "numeric": 6372,
+      "nonnumeric": 3952
+    },
+    "Freight Cost (USD)": {
+      "type": "mixed_decimal_text",
+      "blank": 0,
+      "distinct_nonblank": 6733,
+      "numeric": 6198,
+      "nonnumeric": 4126
+    },
+    "Line Item Insurance (USD)": {
+      "type": "decimal",
+      "blank": 287,
+      "distinct_nonblank": 6722,
+      "numeric": 10037,
+      "nonnumeric": 0
+    }
+  },
+  "duplicates": {
+    "exact_rows": 0,
+    "distinct_order_shipment_pairs": 7030
+  },
+  "delivery_comparison": {
+    "paired": 10324,
+    "early": 2814,
+    "same_day": 6324,
+    "late": 1186,
+    "min_delta_days": -372,
+    "max_delta_days": 192,
+    "po_sent_after_scheduled": 4,
+    "recorded_before_delivered": 3
+  }
+}

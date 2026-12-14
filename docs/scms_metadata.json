@@ -1,0 +1,35 @@
+{
+  "dataset": "SCMS Delivery History Dataset",
+  "catalogue_title": "Supply Chain Shipment Pricing Data",
+  "publisher": "USAID",
+  "catalogue_url": "https://data.amerigeoss.org/dataset/supply-chain-shipment-pricing-data",
+  "usaid_identifier": "https://data.usaid.gov/api/views/a3rc-nmf6",
+  "usaid_download_url": "https://data.usaid.gov/api/views/a3rc-nmf6/rows.csv?accessType=DOWNLOAD",
+  "source_role": "Third-party mirror of SCMS delivery history. Byte equivalence to the USAID export is unverified.",
+  "verified_on": "2026-12-13",
+  "mirror_commit": "137d18708d71e181dcfcd4ef34bc555d42a16314",
+  "mirror_git_blob_sha1": "17fd0f390cd0f8cad926883c42996b2fc63c3fb5",
+  "mirror_url": "https://raw.githubusercontent.com/MSadriAghdam/Supply-Chain-Prediction_Neural-Network-ML/137d18708d71e181dcfcd4ef34bc555d42a16314/SCMS_Delivery_History_Dataset.csv",
+  "local_path": "data/raw/SCMS_Delivery_History_Dataset.csv",
+  "bytes": 3785904,
+  "sha256": "918b992dd3e8d4b64d2a727b2c4ea607603d0c58f19484e73f7b78528c6a8673",
+  "format": {"encoding": "UTF-8 with BOM", "delimiter": ",", "record_separator": "CR", "quoted_multiline_fields": true},
+  "license": {
+    "catalogue_label": "other-license-specified",
+    "catalogue_license_field": "CC BY-ND 4.0",
+    "catalogue_license_url": "https://creativecommons.org/licenses/by-nd/4.0/legalcode",
+    "catalogue_rights_note": "Partner ownership with USAID publishing under CC BY and attributing the partner",
+    "mirror_repository_license": "MIT",
+    "dataset_rights_status": "Unresolved discrepancy between catalogue fields. Mirror repository license does not establish rights to the underlying data.",
+    "current_project_use": "Local acquisition, integrity verification and read-only profiling"
+  },
+  "expected_rows": 10324,
+  "expected_columns": 33,
+  "required_fields": {
+    "supplier": "Vendor",
+    "order": "PO / SO #",
+    "shipment": "ASN/DN #",
+    "scheduled_delivery": "Scheduled Delivery Date",
+    "actual_delivery": "Delivered to Client Date"
+  }
+}
